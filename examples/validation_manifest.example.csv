@@ -1,0 +1,3 @@
+case_id,lon,lat,reference_path,snap_mode
+CASE_A,0.1000,0.1000,<REFERENCE_A.gpkg>,direct
+CASE_B,0.2000,0.2000,<REFERENCE_B.gpkg>,flow
